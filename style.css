@@ -2,25 +2,45 @@ body {
     margin: 0;
     padding: 0;
     overflow-x: hidden;
+    display: flex;
+    justify-content: center;
 
     background-color: #202030;
 }
 
+main {
+    width: 180%;
+}
+
+aside {
+    width: 100%;
+    /* min-width: 200px; */
+}
+
 section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
     margin-bottom: 10px;
+    width: 100%;
 }
 
 #page {
-    margin: 0 auto;
-    padding: 48px 500px 80px;
+    display: flex;
+    flex-direction: column;
+
+    width: 90%;
+    max-width: 800px;
+    padding: 48px 0dvw 0px 0dvw;
     position: relative;
-    z-index: 1;
 }
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    width: 100%;
 
     grid-template-columns: 1fr auto;
     padding: 0px 0px 30px;
@@ -68,9 +88,10 @@ header h1 em {
     text-transform: uppercase;
     display: flex;
 
+
     /* align-items: center; */
-    justify-content: space-between;
-    padding: 10px 200px 0px 200px;
+    justify-content: space-around;
+    /* padding: 10px 200px 0px 200px; */
     margin: 0px 0px 100px 0px;
 }
 
@@ -86,8 +107,7 @@ header h1 em {
 
 .grid {
     display: flex;
-    flex-direction: row;
-    gap: 35px;
+    gap: 5%;
 }
 
 .section-title {
@@ -95,6 +115,7 @@ header h1 em {
     align-items: center;
     justify-content: center;
     gap: 15px;
+    width: 100%;
 
     color: rgb(204, 201, 201);
     font-family: monospace;
@@ -122,6 +143,7 @@ header h1 em {
 }
 
 .line {
+    /* min-width: 100%; */
     flex: 1;
     height: 1px;
     background-color: rgb(232, 160, 64);
@@ -129,17 +151,24 @@ header h1 em {
 }
 
 #edu-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
     color: rgb(204, 201, 201);
     border: solid 1px rgb(46, 46, 46);
-    padding: 0px 120px 24px 24px;
-    width: fit-content;
+    padding: 20px 0 24px 0;
+    width: 80%;
+    /* right: 50%; */
+    /* max-width: 240px; */
     border-radius: 4px;
 
     background-color: #1c1c2c;
 }
 
 .edu-card p {
-    margin: 0px 0px 10px 0px;
+    margin: 0px 0px 3% 0px;
 }
 
 #edu-place {
@@ -147,21 +176,22 @@ header h1 em {
     text-transform: uppercase;
     font-weight: bold;
     font-size: 17px;
+    margin: 0px 0 0 0;
 
     color: rgb(231, 228, 228);
 }
 
 #edu-course {
+    margin: 20px 0 0 0;
     font-family: sans-serif;
     font-size: 13px;
-
-    width: 150px;
 }
 
 #edu-time {
     font-family: sans-serif;
     font-size: 10px;
     letter-spacing: 1px;
+    margin: 5px 0 10px 0;
 
     color: rgb(114, 112, 112);
 }
@@ -191,13 +221,13 @@ header h1 em {
     position: relative;
     border: solid 1px rgb(46, 46, 46);
     background-color: #1c1c2c;
-    padding: 24px 0px 24px 24px;
+    padding: 24px 24px 24px 24px;
     width: fit-content;
     border-radius: 4px;
 }
 
 #experiences-header {
-    padding: 0px 120px 0px 0px;
+    padding: 0px 50% 0px 0px;
 }
 
 #experiences-box::before {
@@ -255,13 +285,14 @@ header h1 em {
     text-transform: uppercase;
     font-size: 12px;
 
-    /* border: solid 1px #ffae42; */
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    align-items: center;
 
-    padding: 0px 34px 0px 10px;
+    margin: auto;
+    
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
 }
 
 #experience-tag div {
@@ -270,4 +301,31 @@ header h1 em {
     border: solid 1px rgb(232, 160, 64);
     background-color: rgba(232, 159, 64, 0.253);
     border-radius: 2px;
+}
+
+/* HOLY FUCK I MANAGED TO MAKE IT RESPONSIVE, OMFG */
+@media (width <= 1000px){
+
+    .grid {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    #edu-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+    color: rgb(204, 201, 201);
+    border: solid 1px rgb(46, 46, 46);
+    padding: 20px 0 24px 0;
+    width: 50%;
+    /* right: 50%; */
+    /* max-width: 240px; */
+    border-radius: 4px;
+
+    background-color: #1c1c2c;
+    }
+
 }
