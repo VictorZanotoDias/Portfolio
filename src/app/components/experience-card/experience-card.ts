@@ -1,5 +1,6 @@
-import { Component, computed, input } from '@angular/core';
 import { DatePipe } from '@angular/common';
+import { Component, computed, inject, input } from '@angular/core';
+import { LanguageService } from '../../i18n/language';
 import { Experience } from '../../models/experience';
 
 @Component({
@@ -9,6 +10,7 @@ import { Experience } from '../../models/experience';
   templateUrl: './experience-card.html',
 })
 export class ExperienceCard {
+  i18n = inject(LanguageService);
   experience = input.required<Experience>();
 
   months = computed(() => {

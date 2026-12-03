@@ -1,4 +1,6 @@
-import { Component, input } from '@angular/core';
+import { Component, inject, input } from '@angular/core';
+import { LanguageService } from '../../i18n/language';
+import { UiKey } from '../../i18n/ui';
 
 @Component({
   imports: [],
@@ -7,5 +9,6 @@ import { Component, input } from '@angular/core';
   templateUrl: './section-title.html',
 })
 export class SectionTitle {
-  title = input.required<string>();
+  i18n = inject(LanguageService);
+  titleKey = input.required<UiKey>();
 }

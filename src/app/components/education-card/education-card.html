@@ -1,16 +1,16 @@
 <article class="card education">
   <h3 class="education__place">{{ education().institution }}</h3>
-  <p class="education__course">{{ education().course }}</p>
+  <p class="education__course">{{ i18n.pick(education().course) }}</p>
   <p class="education__time">
-    {{ education().startDate | date: 'MMM yyyy' | uppercase }} -
+    {{ education().startDate | date: 'MMM yyyy' : undefined : i18n.lang() | uppercase }} -
     @if (education().endDate) {
-      {{ education().endDate | date: 'MMM yyyy' | uppercase }}
+      {{ education().endDate | date: 'MMM yyyy' : undefined : i18n.lang() | uppercase }}
     } @else {
-      Em Andamento
+      {{ i18n.t('inProgress') | uppercase }}
     }
   </p>
 
   @if (!education().endDate) {
-    <span class="education__status">• Em Andamento</span>
+    <span class="education__status">• {{ i18n.t('inProgress') }}</span>
   }
 </article>

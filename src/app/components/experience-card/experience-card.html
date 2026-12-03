@@ -1,23 +1,23 @@
 <article class="card experience">
   <header>
-    <h3 class="experience__title">{{ experience().title }}</h3>
-    <p class="experience__place">{{ experience().place }}</p>
+    <h3 class="experience__title">{{ i18n.pick(experience().title) }}</h3>
+    <p class="experience__place">{{ i18n.pick(experience().place) }}</p>
     <p class="experience__date">
       {{ experience().startDate | date: 'yyyy' }} -
       @if (experience().endDate) {
         {{ experience().endDate | date: 'yyyy' }}
       } @else {
-        Presente
+        {{ i18n.t('present') }}
       }
-      • {{ months() }} meses
+      • {{ months() }} {{ i18n.t(months() === 1 ? 'month' : 'months') }}
     </p>
   </header>
 
-  <p class="experience__description">{{ experience().description }}</p>
+  <p class="experience__description">{{ i18n.pick(experience().description) }}</p>
 
   <ul class="experience__tags">
-    @for (tag of experience().tags; track tag) {
-      <li>{{ tag }}</li>
+    @for (tag of experience().tags; track tag.en) {
+      <li>{{ i18n.pick(tag) }}</li>
     }
   </ul>
 </article>

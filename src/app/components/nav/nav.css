@@ -22,3 +22,21 @@
 .nav a:hover {
   color: var(--color-primary);
 }
+
+.nav__lang {
+  padding: 0;
+  font: inherit;
+  text-transform: inherit;
+  color: var(--color-text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav__lang .active {
+  color: var(--color-primary);
+}
+
+.nav__lang:hover {
+  color: var(--color-text-strong);
+}

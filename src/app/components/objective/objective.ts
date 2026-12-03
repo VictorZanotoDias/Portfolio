@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { PROFILE } from '../../data/profile';
+import { LanguageService } from '../../i18n/language';
 import { SectionTitle } from '../section-title/section-title';
 
 @Component({
@@ -7,4 +9,7 @@ import { SectionTitle } from '../section-title/section-title';
   styleUrl: './objective.css',
   templateUrl: './objective.html',
 })
-export class Objective {}
+export class Objective {
+  i18n = inject(LanguageService);
+  profile = PROFILE;
+}

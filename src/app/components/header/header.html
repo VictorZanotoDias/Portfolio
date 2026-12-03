@@ -1,6 +1,6 @@
 <header class="header">
   <div class="header__info">
-    <p class="header__role">Engenheiro de Software</p>
+    <p class="header__role">{{ i18n.pick(profile.role) }}</p>
 
     <h1 class="header__name">
       Victor Zanoto
@@ -8,12 +8,12 @@
       <em>Dias</em>
     </h1>
 
-    <p class="header__skills">HTML • CSS • JavaScript • Python</p>
+    <p class="header__skills">{{ profile.skills }}</p>
   </div>
 
-  <img
-    class="header__photo"
-    src="imagens/profile.jpg"
-    alt="Foto de Victor Zanoto Dias"
+  <img 
+    class="header__photo" 
+    src="imagens/profile.jpg" 
+    [alt]="i18n.t('photoAlt')" 
   />
 </header>

@@ -1,7 +1,9 @@
+import { Localized } from '../i18n/types';
+
 export interface Education {
   id: string;
   institution: string;
-  course: string;
-  startDate: string;      // ISO format: '2026-01-01'
-  endDate: string | null; // null = still ongoing
-}   
+  course: Localized;
+  startDate: string;       // ISO 8601 date string
+  endDate: string | null;  // ISO 8601 date string or null for ongoing education
+}

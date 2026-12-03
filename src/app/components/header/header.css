@@ -28,6 +28,7 @@
 
 .header__skills {
   color: var(--color-text-strong);
+  max-width: 400px;
 }
 
 .header__name {

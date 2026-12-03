@@ -3,7 +3,7 @@
     <app-objective />
     <app-about />
      <section class="block">
-      <app-section-title title="Experiences" />
+      <app-section-title titleKey="sectionExperiences" />
       <div class="list">
         @for (experience of experiences; track experience.id) {
           <app-experience-card [experience]="experience" />
@@ -14,7 +14,7 @@
 
   <aside>
     <section class="block">
-      <app-section-title title="Formação" />
+      <app-section-title titleKey="sectionEducation" />
       <div class="list">
         @for (item of education; track item.id) {
           <app-education-card [education]="item" />

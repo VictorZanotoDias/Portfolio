@@ -1,6 +1,14 @@
 <nav class="nav">
-  <!-- Step 5 will replace this with a router link -->
-  <a href="#">Contato</a>
   <a href="https://github.com/VictorZanotoDias" target="_blank" rel="noopener noreferrer">GitHub</a>
   <a href="https://www.linkedin.com/in/victorzanotodias/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+  <button
+    type="button"
+    class="nav__lang"
+    [attr.aria-label]="i18n.t('switchLanguage')"
+    (click)="i18n.toggle()"
+  >
+    <span [class.active]="i18n.lang() === 'pt'">PT</span> |
+    <span [class.active]="i18n.lang() === 'en'">EN</span>
+  </button>
 </nav>

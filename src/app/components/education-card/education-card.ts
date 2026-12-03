@@ -1,5 +1,6 @@
 import { DatePipe, UpperCasePipe } from '@angular/common';
-import { Component, input } from '@angular/core';
+import { Component, inject, input } from '@angular/core';
+import { LanguageService } from '../../i18n/language';
 import { Education } from '../../models/education';
 
 @Component({
@@ -9,5 +10,6 @@ import { Education } from '../../models/education';
   templateUrl: './education-card.html',
 })
 export class EducationCard {
+  i18n = inject(LanguageService);
   education = input.required<Education>();
 }
