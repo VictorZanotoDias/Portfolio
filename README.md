@@ -62,22 +62,6 @@ public/
 └── imagens/          # static images
 ```
 
-## Adding content
-
-To add an experience or a course, add an object to the matching array in `src/app/data/`:
-
-```ts
-{
-  id: 'unique-id',
-  title: 'Job title',
-  place: 'Company • City',
-  startDate: '2026-01-01',
-  endDate: null, // null = ongoing
-  description: '...',
-  tags: ['Angular', 'TypeScript'],
-}
-```
-
 ## Contact
 
 - GitHub: [@VictorZanotoDias](https://github.com/VictorZanotoDias)
