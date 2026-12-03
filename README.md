@@ -19,8 +19,7 @@ I'm a Software Engineering student at PUCPR. This project is a rewrite of my ori
 - Component-based layout (header, navigation, reusable section titles, cards)
 - Content driven by typed data (`interfaces` + data files), so adding an experience or course takes one object
 - Responsive layout
-- Contact page with form _(in progress)_
-- Language switcher: pt-BR / EN _(in progress)_
+- Language switcher: pt-BR / EN
 
 ## Getting started
 
@@ -29,7 +28,7 @@ I'm a Software Engineering student at PUCPR. This project is a rewrite of my ori
 ```bash
 # clone the repository
 git clone https://github.com/VictorZanotoDias/Portfolio.git
-cd <repository-name>
+cd Portfolio
 
 # install dependencies
 npm install
@@ -66,3 +65,4 @@ public/
 
 - GitHub: [@VictorZanotoDias](https://github.com/VictorZanotoDias)
 - LinkedIn: [@VictorZanotoDias](https://www.linkedin.com/in/victorzanotodias/)
+- Email: [@VictorZanoto] (mailto:victorzanoto@gmail.com)
