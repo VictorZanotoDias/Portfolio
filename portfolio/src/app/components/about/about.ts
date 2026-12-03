@@ -1,0 +1,10 @@
+import { Component } from '@angular/core';
+import { SectionTitle } from '../section-title/section-title';
+
+@Component({
+  imports: [SectionTitle],
+  selector: 'app-about',
+  styleUrl: './about.css',
+  templateUrl: './about.html',
+})
+export class About {}

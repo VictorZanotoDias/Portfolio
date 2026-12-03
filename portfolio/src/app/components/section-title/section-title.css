@@ -1,0 +1,24 @@
+:host {
+  display: block;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--fs-md);
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background-color: var(--color-primary);
+}

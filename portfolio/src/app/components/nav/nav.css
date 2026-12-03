@@ -1,0 +1,24 @@
+:host {
+  display: block;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  margin-bottom: 40px;
+
+  font-family: var(--font-mono);
+  font-size: var(--fs-md);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.nav a {
+  color: var(--color-text-strong);
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: var(--color-primary);
+}

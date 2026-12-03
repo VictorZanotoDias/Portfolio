@@ -1,0 +1,25 @@
+<div class="home">
+  <main>
+    <app-objective />
+    <app-about />
+     <section class="block">
+      <app-section-title title="Experiences" />
+      <div class="list">
+        @for (experience of experiences; track experience.id) {
+          <app-experience-card [experience]="experience" />
+        }
+      </div>
+    </section>
+  </main>
+
+  <aside>
+    <section class="block">
+      <app-section-title title="Formação" />
+      <div class="list">
+        @for (item of education; track item.id) {
+          <app-education-card [education]="item" />
+        }
+      </div>
+    </section>
+  </aside>
+</div>

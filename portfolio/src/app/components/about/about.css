@@ -1,0 +1,11 @@
+:host {
+  display: block;
+  margin-bottom: 50px;
+}
+
+.about {
+  font-family: var(--font-sans);
+  font-size: var(--fs-md);
+  line-height: 1.4;
+  color: var(--color-text-soft);
+}

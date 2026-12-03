@@ -1,0 +1,16 @@
+<article class="card education">
+  <h3 class="education__place">{{ education().institution }}</h3>
+  <p class="education__course">{{ education().course }}</p>
+  <p class="education__time">
+    {{ education().startDate | date: 'MMM yyyy' | uppercase }} -
+    @if (education().endDate) {
+      {{ education().endDate | date: 'MMM yyyy' | uppercase }}
+    } @else {
+      Em Andamento
+    }
+  </p>
+
+  @if (!education().endDate) {
+    <span class="education__status">• Em Andamento</span>
+  }
+</article>

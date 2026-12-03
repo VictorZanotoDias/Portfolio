@@ -1,0 +1,67 @@
+/* You can add global styles to this file, and also import other style files */
+:root {
+
+    /* ---------- PALETA PRINCIPAL ----------
+       Identidade visual do portfólio: fundo escuro + destaque âmbar. */
+    --color-primary:         rgb(232, 160, 64);                   /* #e8a040 — destaque (links, linhas, tags) */
+    --color-primary-rgb:     232, 160, 64;                          /* canais RGB p/ usar com transparência     */
+    --color-primary-soft:    rgba(var(--color-primary-rgb), 0.25);  /* fundo de tags/badges                     */
+    --color-primary-border:  rgba(var(--color-primary-rgb), 0.6);   /* borda de badges                          */
+
+    --color-bg:              #202030;              /* fundo da página */
+    --color-surface:         #1c1c2c;              /* cards / caixas  */
+    --color-border:          rgb(46, 46, 46);      /* bordas sutis    */
+
+    /* ---------- TEXTO ---------- */
+    --color-text-strong:     rgb(255, 255, 255);            /* títulos, nome        */
+    --color-text:            rgb(204, 201, 201);            /* texto corrido        */
+    --color-text-soft:       rgba(204, 201, 201, 0.849);    /* parágrafos longos    */
+    --color-text-highlight:  rgb(231, 228, 228);            /* nome da instituição  */
+    --color-text-muted:      rgb(114, 112, 112);            /* datas, infos leves   */
+
+    /* ---------- PALETA SECUNDÁRIA ----------
+       Cores de apoio, usadas em detalhes e gradientes. */
+    --color-secondary:       #7812fd;              /* roxo — gradiente do card de experiência */
+    --color-primary-light:   #ffae42;              /* âmbar claro — gradiente                 */
+
+    /* Presentes nas páginas de contato (contato/*.css), listadas aqui
+       para manter tudo centralizado quando migrarem para este arquivo: */
+    --color-accent-pink:     rgb(255, 0, 191);     /* rosa neon — destaque do formulário */
+    --color-bg-deep:         #101026;              /* fundo escuro do formulário         */
+    --color-text-light:      #f5f5f5;              /* texto claro do formulário          */
+
+    /* ---------- FONTES ---------- */
+    --font-mono: monospace;                        /* rótulos, títulos de seção, tags, datas */
+    --font-sans: sans-serif;                       /* textos corridos                        */
+    --font-heading: Arial, Helvetica, sans-serif;  /* nome (h1)                              */
+
+    /* ---------- TAMANHOS DE FONTE ---------- */
+    --fs-xs:   10px;   /* datas, local da experiência   */
+    --fs-sm:   12px;   /* rótulo de cargo, tags         */
+    --fs-base: 14px;   /* caixa de objetivo             */
+    --fs-md:   15px;   /* títulos de seção, parágrafos  */
+    --fs-lg:   17px;   /* nome da instituição           */
+
+    /* ---------- OUTROS ---------- */
+    --radius:     4px;
+    --radius-sm:  2px;
+    --page-max-width: 800px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  background-color: var(--color-bg);
+}
+
+.card {
+  background-color: var(--color-surface);
+  border: solid 1px var(--color-border);
+  border-radius: var(--radius);
+}

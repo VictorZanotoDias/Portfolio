@@ -1,0 +1,6 @@
+.page {
+  width: 90%;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  padding: 48px 0 48px 0; /* 48px de padding em cima e embaixo, 0 nas laterais */
+}
