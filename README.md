@@ -65,4 +65,4 @@ public/
 
 - GitHub: [@VictorZanotoDias](https://github.com/VictorZanotoDias)
 - LinkedIn: [@VictorZanotoDias](https://www.linkedin.com/in/victorzanotodias/)
-- Email: [@VictorZanoto] (mailto:victorzanoto@gmail.com)
+- Email: [@VictorZanoto](mailto:victorzanoto@gmail.com)
