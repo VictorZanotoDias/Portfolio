@@ -1,59 +1,84 @@
-# Portfolio
+# Victor Zanoto Dias — Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+Personal portfolio built with **Angular** and **TypeScript**, showcasing my objective, experience, and education. Available in **Brazilian Portuguese** and **English**.
 
-## Development server
+🔗 **Live site:** _coming soon_
 
-To start a local development server, run:
+## About
+
+I'm a Software Engineering student at PUCPR. This project is a rewrite of my original HTML/CSS portfolio, built as a hands-on way to learn Angular: components, typed data, routing, forms, and internationalization.
+
+## Tech stack
+
+- [Angular](https://angular.dev/)
+- TypeScript
+- CSS (custom properties for theming)
+
+## Features
+
+- Component-based layout (header, navigation, reusable section titles, cards)
+- Content driven by typed data (`interfaces` + data files), so adding an experience or course takes one object
+- Responsive layout
+- Contact page with form _(in progress)_
+- Language switcher: pt-BR / EN _(in progress)_
+
+## Getting started
+
+**Prerequisites:** [Node.js](https://nodejs.org/) (LTS) and npm.
 
 ```bash
+# clone the repository
+git clone https://github.com/VictorZanotoDias/Portfolio.git
+cd <repository-name>
+
+# install dependencies
+npm install
+
+# start the dev server
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Then open `http://localhost:4200`. The app reloads automatically when you edit a file.
 
-## Code scaffolding
+### Useful commands
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+| Command | Description |
+|---|---|
+| `ng serve` | Run the development server |
+| `ng build` | Create a production build in `dist/` |
+| `ng test` | Run unit tests |
 
-```bash
-ng generate component component-name
+## Project structure
+
+```
+src/
+├── app/
+│   ├── components/   # reusable UI pieces (header, nav, cards, ...)
+│   ├── data/         # portfolio content (experiences, education)
+│   ├── models/       # TypeScript interfaces
+│   └── pages/        # page-level components (home, ...)
+├── styles.css        # global styles and design tokens
+public/
+└── imagens/          # static images
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Adding content
 
-```bash
-ng generate --help
+To add an experience or a course, add an object to the matching array in `src/app/data/`:
+
+```ts
+{
+  id: 'unique-id',
+  title: 'Job title',
+  place: 'Company • City',
+  startDate: '2026-01-01',
+  endDate: null, // null = ongoing
+  description: '...',
+  tags: ['Angular', 'TypeScript'],
+}
 ```
 
-## Building
+## Contact
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- GitHub: [@VictorZanotoDias](https://github.com/VictorZanotoDias)
+- LinkedIn: [@VictorZanotoDias](https://www.linkedin.com/in/victorzanotodias/)
